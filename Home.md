@@ -9,7 +9,7 @@ The main beebem-windows repository treats the `master` branch as stable, in that
 Other branches in the repository are:
 
 * [`no-master-128`](https://github.com/stardot/beebem-windows/tree/no-master128) -- This branch contains release 1.05.
-* [`Robert-schmidt`](https://github.com/stardot/beebem-windows/tree/no-master128) -- This branch contains a build of BeebEm 0.04 by Robert Schmidt.
+* [`robert-schmidt`](https://github.com/stardot/beebem-windows/tree/no-master128) -- This branch contains a build of BeebEm 0.04 by Robert Schmidt.
 
 ### Keeping your fork in sync
 
