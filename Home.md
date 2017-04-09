@@ -42,6 +42,8 @@ Those wishing to submit code/bug-fixes should:
 
 Once a pull-request is opened, someone from the BeebEm development team will take a look at it.
 
+[This article](http://kensheedlo.com/essays/why-you-should-use-a-rebase-workflow/) further explains the rebase workflow.
+
 ### Merging changes / Pull Requests
 
 The history of `master` should be as linear as possible, therefore when merging changes to it the branch(es) in question should be rebased against `master` first of all.  This will stop a merge commit from happening.
