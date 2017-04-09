@@ -35,7 +35,7 @@ Those wishing to submit code/bug-fixes should:
     git remote add upstream https://github.com/stardot/beebem-windows.git
     git fetch upstream
     ```
-* Create a topic-branch to house your work
+* Create a topic-branch to house your work. One branch per logical change is preferred.
 * Rebase it against `upstream/master`
 * Push the latest changes to your fork
 * Open a pull-request
