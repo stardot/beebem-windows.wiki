@@ -32,7 +32,7 @@ Those wishing to submit code/bug-fixes should:
 * Add the [stardot beebem-windows](https://github.com/stardot/beebem-windows.git) as an upstream
   remote:
     ```
-    git remote add upstream https://github.com/stardot/beebem-windows.git
+    git remote add upstream git@github.com:stardot/beebem-windows.git
     git fetch upstream
     ```
 * Create a topic-branch to house your work. One branch per logical change is preferred.
